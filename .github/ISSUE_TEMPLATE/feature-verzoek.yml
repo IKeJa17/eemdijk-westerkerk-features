@@ -1,0 +1,81 @@
+name: Functie of verbetering
+description: Dien een wens, idee of verbetering voor de website in
+title: '[Verzoek]: '
+labels: ['backlog', 'te-beoordelen']
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Beschrijf kort en duidelijk wat je graag op de website wilt zien of veranderen.
+
+  - type: input
+    id: samenvatting
+    attributes:
+      label: Korte samenvatting
+      description: Beschrijf het verzoek in 1 zin
+      placeholder: 'Bijvoorbeeld: Voeg een pagina toe met activiteiten voor kinderen'
+    validations:
+      required: true
+
+  - type: textarea
+    id: waarom
+    attributes:
+      label: Waarom is dit nodig?
+      description: Welk probleem lost dit op voor bezoekers of gemeenteleden?
+      placeholder: Bezoekers kunnen nu niet makkelijk vinden...
+    validations:
+      required: true
+
+  - type: textarea
+    id: gewenst_resultaat
+    attributes:
+      label: Gewenst resultaat
+      description: Wat moet de website straks kunnen of laten zien?
+      placeholder: De website moet...
+    validations:
+      required: true
+
+  - type: dropdown
+    id: onderdeel
+    attributes:
+      label: Onderdeel van de website
+      options:
+        - Inhoud
+        - Ontwerp
+        - Over ons
+        - Kerkdiensten
+        - Preekrooster
+        - Contact
+        - Inloggen / rechten
+        - Anders
+    validations:
+      required: true
+
+  - type: dropdown
+    id: prioriteit
+    attributes:
+      label: Prioriteit
+      options:
+        - Laag
+        - Middel
+        - Hoog
+    validations:
+      required: true
+
+  - type: textarea
+    id: acceptatiecriteria
+    attributes:
+      label: Wanneer is dit klaar?
+      description: Zet hier bij voorkeur korte punten neer
+      placeholder: |
+        - Een bezoeker kan ...
+        - De pagina laat ... zien
+        - Het werkt goed op mobiel
+    validations:
+      required: true
+
+  - type: textarea
+    id: extra_notities
+    attributes:
+      label: Extra informatie
+      description: Eventuele voorbeelden, links, screenshots of achtergrondinformatie
